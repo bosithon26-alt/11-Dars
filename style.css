@@ -1,0 +1,14 @@
+body{
+    background-color: rgb(255, 0, 51);
+    text-align: center;
+}
+
+header{
+    background-color: aqua;
+    color: white;
+}
+
+main{
+    background-color: rgb(205, 205, 143);
+    height: 800px;
+}
